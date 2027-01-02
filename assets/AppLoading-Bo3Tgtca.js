@@ -1,0 +1,1 @@
+import{Lt as e,o as t}from"./index-Cne5tQhW.js";var n=e();function r(){return n.jsxs(`div`,{className:`app-loading`,role:`status`,"aria-live":`polite`,children:[n.jsx(t,{className:`app-loading-mark`}),n.jsx(`span`,{className:`app-loading-text`,children:`Loading your charts…`})]})}export{r as t};

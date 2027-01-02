@@ -1,0 +1,1 @@
+import{Bt as e,Mt as t,Rt as n}from"./index-Cne5tQhW.js";var r=e(n(),1);function i(e){let n=t({select:t=>function(e,t){return e.replace(/\/+$/,``)===t.replace(/\/+$/,``)}(t.pathname,e)?t.state:null}),i=r.useRef(n??{});return n&&(i.current=n),i.current}export{i as t};
